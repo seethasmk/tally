@@ -1,0 +1,4 @@
+*.o
+/tally
+build/
+.DS_Store
